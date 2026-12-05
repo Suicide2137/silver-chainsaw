@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "M M",
+    "M M"
+  ],
+  "key": { "M": { "item": "modobozu:thermal_regulating_material" } },
+  "result": { "id": "modobozu:liner_legs", "count": 1 },
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "toughasnails" }]
+}

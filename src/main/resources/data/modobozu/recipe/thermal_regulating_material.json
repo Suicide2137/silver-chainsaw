@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "modobozu:warming_liner_material" },
+    { "item": "modobozu:cooling_liner_material" }
+  ],
+  "result": { "id": "modobozu:thermal_regulating_material", "count": 1 },
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "toughasnails" }]
+}

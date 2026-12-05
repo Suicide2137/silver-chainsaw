@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SSS"
+  ],
+  "key": {
+    "S": { "item": "minecraft:string" },
+    "G": { "item": "modobozu:cooling_goo" }
+  },
+  "result": { "id": "modobozu:cooling_liner_material", "count": 1 },
+  "neoforge:conditions": [{ "type": "neoforge:mod_loaded", "modid": "toughasnails" }]
+}

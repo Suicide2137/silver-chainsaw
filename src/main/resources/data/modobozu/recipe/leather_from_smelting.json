@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "modobozu:rawhide"
+  },
+  "result": {
+    "id": "minecraft:leather"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

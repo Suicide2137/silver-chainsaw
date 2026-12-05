@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:campfire"
+    },
+    "title": "Witaj w Obozie",
+    "description": "Rozgość się... i uważaj na krowy.",
+    "frame": "task",
+    "background": "minecraft:textures/block/dirt.png",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "joined": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

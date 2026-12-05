@@ -1,0 +1,17 @@
+{
+  "menu_1": {
+    "sounds": ["modobozu:menu_1"]
+  },
+  "menu_2": {
+    "sounds": ["modobozu:menu_2"]
+  },
+  "menu_3": {
+    "sounds": ["modobozu:menu_3"]
+  },
+  "freddy_nose": {
+    "sounds": ["modobozu:freddy_nose"]
+  },
+  "freddy_scream": {
+    "sounds": ["modobozu:freddy_scream"]
+  }
+}

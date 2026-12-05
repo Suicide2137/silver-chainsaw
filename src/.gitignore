@@ -1,0 +1,22 @@
+# Gradle & Build outputs
+.gradle/
+build/
+out/
+
+# Minecraft runtime / test saves / logs
+run/
+runs/
+logs/
+
+# IntelliJ IDEA user-specific files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+*.iws
+*.iml
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db

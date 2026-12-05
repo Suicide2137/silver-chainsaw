@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="All Rights Reserved"
+
+[[mods]]
+modId="modobozu"
+version="1.0.0"
+displayName="Mod Obozu"
+
+[[dependencies.modobozu]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.modobozu]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.modobozu]]
+modId="toughasnails"
+type="optional"
+versionRange="[10.1.0,)"
+ordering="AFTER"
+side="BOTH"

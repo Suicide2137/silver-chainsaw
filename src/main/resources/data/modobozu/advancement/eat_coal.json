@@ -1,0 +1,29 @@
+{
+  "parent": "modobozu:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:coal"
+    },
+    "title": "Śląska Dieta",
+    "description": "Jak u mamy",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ate_coal": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:coal"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ate_coal"
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "modobozu:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": "Świadek",
+    "description": "Widziałeś jak ktoś obdziera krowę żywcem. Nie zapomnisz tego.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "witnessed_criterion": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "witnessed_criterion"
+    ]
+  ]
+}

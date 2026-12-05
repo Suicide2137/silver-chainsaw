@@ -1,0 +1,25 @@
+{
+  "itemGroup.modobozu": "Example Mod Tab",
+  "block.modobozu.example_block": "Example Block",
+  "item.modobozu.example_item": "Example Item",
+  "item.modobozu.rawhide": "Surowa skóra",
+  "item.modobozu.charcoal_water": "Woda oczyszczająca",
+  "item.modobozu.liner_helmet": "Warming/Cooling Helmet Liner",
+  "item.modobozu.liner_chest": "Warming/Cooling Chestplate Liner",
+  "item.modobozu.liner_legs": "Warming/Cooling Leggings Liner",
+  "item.modobozu.liner_boots": "Warming/Cooling Boots Liner",
+  "item.modobozu.cooling_goo": "Cooling Goo",
+  "item.modobozu.heating_goo": "Heating Goo",
+  "item.modobozu.cooling_liner_material": "Cooling Liner Material",
+  "item.modobozu.heating_liner_material": "Heating Liner Material",
+  "item.modobozu.thermal_regulating_material": "Thermal Regulating Material",
+
+
+  "modobozu.configuration.title": "Mod Obozu Configs",
+  "modobozu.configuration.section.modobozu.common.toml": "Mod Obozu Configs",
+  "modobozu.configuration.section.modobozu.common.toml.title": "Mod Obozu Configs",
+  "modobozu.configuration.items": "Item List",
+  "modobozu.configuration.logDirtBlock": "Log Dirt Block",
+  "modobozu.configuration.magicNumberIntroduction": "Magic Number Text",
+  "modobozu.configuration.magicNumber": "Magic Number"
+}

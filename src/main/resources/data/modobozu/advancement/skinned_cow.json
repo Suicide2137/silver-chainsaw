@@ -1,0 +1,32 @@
+{
+  "parent": "modobozu:root",
+  "display": {
+    "icon": {
+      "id": "modobozu:rawhide"
+    },
+    "title": "What did you do...",
+    "description": "You monster",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sheared_cow": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:shears"
+        },
+        "entity": {
+          "type": "minecraft:cow"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sheared_cow"
+    ]
+  ]
+}
